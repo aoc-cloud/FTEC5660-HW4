@@ -1,0 +1,11 @@
+# secrets and local files
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# built indexes (must be rebuilt from the corpus, never committed)
+*.pkl
+*.index
+index/
